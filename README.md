@@ -10,6 +10,7 @@ The scripts load expression tables, inspect the data and filter genes using log2
 * Pandas
 * Miniconda
 * Git / GitHub
+* Volcano Plot
 
 ## Files
 
@@ -23,3 +24,9 @@ The scripts load expression tables, inspect the data and filter genes using log2
 * Filtering differential expression results.
 * Using a reproducible Python environment.
 * Keeping the project structure simple and readable.
+
+## Visualization
+
+I learned how to simulate differential gene expression data and visualize it using a volcano plot.
+
+![Volcano Plot](volcano_plot.png)
